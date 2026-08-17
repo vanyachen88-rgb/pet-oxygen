@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+/* ============================================================
+   設計 Token — 寵物氧氣機品牌視覺系統
+   色彩：暖白 + 鼠尾草綠（溫暖自然）+ 粉嫩杏橘（點綴）
+   ============================================================ */
+:root {
+  --color-bg: #fffdfa;
+  --color-bg-soft: #f2f8ee;
+  --color-bg-soft-2: #e8f2e1;
+
+  --color-primary-50: #f2f8ee;
+  --color-primary-100: #e1eeda;
+  --color-primary-200: #c7dfbc;
+  --color-primary-300: #a3cb93;
+  --color-primary-400: #82b56e;
+  --color-primary-500: #669b52;
+  --color-primary-600: #517f40;
+  --color-primary-700: #456b37;
+  --color-primary-800: #38562d;
+  --color-primary-900: #2c4423;
+
+  --color-accent-300: #ffd9bf;
+  --color-accent-400: #f8bd97;
+  --color-accent-500: #f0a173;
+  --color-accent-600: #dd8556;
+
+  --color-text: #33392c;
+  --color-text-muted: #656f56;
+  --color-text-soft: #909c80;
+  --color-border: #e2ecd8;
+
+  --font-display: "Noto Sans TC", sans-serif;
+  --font-body: "Noto Sans TC", sans-serif;
+  --font-accent: "Manrope", sans-serif;
+
+  --site-heading-scale: 1;
+}
+
+@theme inline {
+  --color-bg: var(--color-bg);
+  --color-bg-soft: var(--color-bg-soft);
+  --color-bg-soft-2: var(--color-bg-soft-2);
+
+  --color-primary-50: var(--color-primary-50);
+  --color-primary-100: var(--color-primary-100);
+  --color-primary-200: var(--color-primary-200);
+  --color-primary-300: var(--color-primary-300);
+  --color-primary-400: var(--color-primary-400);
+  --color-primary-500: var(--color-primary-500);
+  --color-primary-600: var(--color-primary-600);
+  --color-primary-700: var(--color-primary-700);
+  --color-primary-800: var(--color-primary-800);
+  --color-primary-900: var(--color-primary-900);
+
+  --color-accent-300: var(--color-accent-300);
+  --color-accent-400: var(--color-accent-400);
+  --color-accent-500: var(--color-accent-500);
+  --color-accent-600: var(--color-accent-600);
+
+  --color-text: var(--color-text);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-soft: var(--color-text-soft);
+  --color-border: var(--color-border);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-accent: var(--font-accent);
+
+  --animate-breathe: breathe 4s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.7s ease-out both;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.9;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--color-primary-200);
+  color: var(--color-primary-900);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
